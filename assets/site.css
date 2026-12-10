@@ -157,6 +157,10 @@ ul,ol{margin:0;padding:0;list-style:none}
 .dark .btn.ghost:hover{border-color:#fff}
 .dark .fine{margin:18px 0 0;font-size:14.5px;color:#b9c3e3}
 @media(min-width:760px){.suite{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mon-try{display:grid;gap:18px;align-items:center;margin:0 0 34px}
+.mon-try h3{font-size:1.4rem;font-weight:800;letter-spacing:-.02em}
+.mon-try p{margin:8px 0 0;max-width:30em}
+@media(min-width:900px){.mon-try{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px}}
 
 /* closing call to action */
 .end{padding:64px 0 76px;text-align:center}
