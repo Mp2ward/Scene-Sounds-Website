@@ -180,8 +180,8 @@ footer.site a:hover{text-decoration:underline}
 @media(min-width:900px){footer.site .wrap{grid-template-columns:1fr auto;align-items:start}}
 
 /* Book a demo: a small round button in the bottom right corner */
-.fab-demo{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;display:grid;place-items:center;width:76px;height:76px;padding:0;border-radius:50%;background:var(--navy);color:#fff;font:700 14px/1.15 var(--font);text-align:center;text-decoration:none;box-shadow:0 0 0 2px #fff,0 10px 26px rgba(13,27,76,.35);transition:transform .2s ease,box-shadow .2s ease}
-.fab-demo:hover{transform:translateY(-2px);box-shadow:0 0 0 2px #fff,0 14px 32px rgba(13,27,76,.42)}
+.fab-demo{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;display:grid;place-items:center;width:76px;height:76px;padding:0;border-radius:50%;background:var(--navy);color:#fff;font:700 14px/1.15 var(--font);text-align:center;text-decoration:none;box-shadow:0 10px 26px rgba(13,27,76,.35);transition:transform .2s ease,box-shadow .2s ease}
+.fab-demo:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(13,27,76,.42)}
 @media(min-width:900px){.fab-demo{right:calc(28px + env(safe-area-inset-right,0px));bottom:calc(28px + env(safe-area-inset-bottom,0px));width:88px;height:88px;font-size:15px}}
 @media print{.fab-demo{display:none}}
 
